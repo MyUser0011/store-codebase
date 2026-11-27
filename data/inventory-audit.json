@@ -1,0 +1,39 @@
+{
+  "clock": "scenario time, not wall-clock",
+  "source": "seeded for this exercise",
+  "sku": "HOT-1",
+  "periods": [
+    {
+      "deployment": "D1",
+      "window": "09:00-09:05",
+      "reservation": "disabled",
+      "oversoldUnits": 0,
+      "unreservedSales": 61
+    },
+    {
+      "deployment": "D2-A",
+      "window": "09:05-10:41",
+      "reservation": "enabled",
+      "oversoldUnits": 9,
+      "note": "duplicate reservations from retried checkouts"
+    },
+    {
+      "deployment": "D2-B",
+      "window": "10:41-10:59",
+      "reservation": "enabled",
+      "oversoldUnits": 41,
+      "note": "duplicate reservations from retried checkouts"
+    },
+    {
+      "deployment": "D1",
+      "window": "10:59-11:30",
+      "reservation": "disabled",
+      "oversoldUnits": 0,
+      "unreservedSales": 1204
+    }
+  ],
+  "totals": {
+    "oversoldUnits": 50,
+    "unreservedSales": 1265
+  }
+}
