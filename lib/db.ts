@@ -9,8 +9,9 @@ export interface PoolSettings {
 }
 
 export function resolvePoolSettings(env: Record<string, string | undefined>): PoolSettings {
-  void env;
-  return { max: 1, source: "hardcoded", raw: undefined };
+  const raw = env.DB_CONNS_PER_INSTANCE;
+  const max = Number(raw ?? 2);
+  return { max, source: raw === undefined ? "default" : "env:DB_CONNS_PER_INSTANCE", raw };
 }
 
 export class Pool {
