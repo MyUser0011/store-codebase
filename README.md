@@ -13,7 +13,7 @@ pnpm sim --env DB_POOL_MAX=2 --region fra1 --runs 5
 ```
 
 `pnpm sim` reads `vercel.json` for the function region and takes variable
-overrides with `--env NAME=value` (`--env NAME=unset` for a missing variable).
+overrides with `--env NAME=value` (`--env NAME=unset` for a missing variable)
 
 ## Check a deployments
 
